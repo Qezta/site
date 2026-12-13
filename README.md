@@ -63,11 +63,11 @@ Marketing/landing site for [qezta.com](https://qezta.com).
 ## Development
 
 ```sh
-pnpm install
-pnpm dev        # vite dev server on :5174
-pnpm check      # svelte-check
-pnpm lint       # prettier + eslint
-pnpm build      # static site build
+bun install
+bun run dev        # vite dev server on :5174
+bun run check      # svelte-check
+bun run lint       # prettier + eslint
+bun run build      # static site build
 ```
 
 <div align="right">
