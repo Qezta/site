@@ -41,5 +41,9 @@
     "@vercel/speed-insights": "^1.2.0",
     "sass": "^1.89.0",
     "three": "^0.178.0"
-  }
+  },
+  "trustedDependencies": [
+    "@parcel/watcher"
+  ],
+  "packageManager": "bun@1.3.13"
 }
