@@ -1,9 +1,9 @@
 <html lang="en">
 <head>
 	<meta charset='utf-8'>
-	<meta property='og:image' content='https://divit.site/resources/smallLogo.png'/>
-	<meta property="og:site_name" content="Divit Mittal">
-	<meta property="og:url" content="https://divit.site">
+	<meta property='og:image' content='https://qezta.com/qezta.png'/>
+	<meta property="og:site_name" content="Qezta">
+	<meta property="og:url" content="https://qezta.com">
 	<meta property="og:type" content="website">
 	<meta property='og:image:alt' content='Abstract Logo'/>
 	<meta property='og:title' content='n/a'/>

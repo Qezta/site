@@ -56,8 +56,8 @@
 <svelte:head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="og:title" content="Qezta" />
-  <meta property="og:description" content="Qezta - Coming Soon" />
+  <meta property="og:title" content="Qezta" />
+  <meta property="og:description" content="Software, infrastructure and developer tools." />
   <meta name="twitter:card" content="summary" />
   <meta name="theme-color" content="#000" />
   <title>Qezta</title>
