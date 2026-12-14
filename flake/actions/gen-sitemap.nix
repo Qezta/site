@@ -1,4 +1,4 @@
-_: {
+{ghaPins, ...}: {
   flake.actions-nix.workflows.".github/workflows/gen-sitemap.yml" = {
     on = {
       push = {
@@ -27,7 +27,7 @@ _: {
       steps = [
         {
           name = "Checkout main";
-          uses = "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1"; # v7.0.1
+          uses = ghaPins.checkout;
           "with" = {
             ref = "main";
             # The generator uses each file's last commit date for lastmod.
@@ -44,7 +44,7 @@ _: {
         }
         {
           name = "Create or update sitemap pull request";
-          uses = "peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1"; # v8.1.3
+          uses = ghaPins.createPullRequest;
           "with" = {
             base = "main";
             branch = "automation/update-sitemap";
