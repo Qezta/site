@@ -1,10 +1,12 @@
 # Qezta
 
-> Qezta is the landing site for qezta.com.
+> Software, infrastructure and developer tools. Contact: hello@qezta.com
 
 ## Site
 
 - [Home](https://qezta.com/): Marketing and landing page for Qezta.
-- [Divit Mittal](https://divit.qezta.com/): Personal portfolio site connected to Qezta.
+- [company-framework](https://github.com/Qezta/company-framework)
+- [infra](https://github.com/Qezta/infra)
+- [ui](https://github.com/Qezta/ui)
 - [Sitemap](https://qezta.com/sitemap.xml): XML sitemap for crawlable site URLs.
 - [Robots](https://qezta.com/robots.txt): Crawler access policy.

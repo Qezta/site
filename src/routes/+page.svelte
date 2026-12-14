@@ -2,55 +2,26 @@
   import SourceLink from "@qezta/ui/components/atoms/SourceLink.svelte";
   import SiteFooter from "$lib/components/SiteFooter.svelte";
 
-  const mainSiteUrl = "https://divit.qezta.com";
-  const logoSrc = "./qezta.gif";
-  const logoAlt = "Animated Qezta torus logo";
-  const contacts = [
-    { purpose: "General enquiries", email: "hello@qezta.com" },
-    { purpose: "Security reports", email: "security@qezta.com" },
-    { purpose: "Privacy requests", email: "privacy@qezta.com" },
-    { purpose: "Legal notices", email: "legal@qezta.com" },
-  ];
+  const projects = ["company-framework", "infra", "ui"];
 </script>
 
-<div class="placeholder-container">
+<div class="homepage">
   <div class="logo-mark">
-    <img src={logoSrc} alt={logoAlt} class="logo" />
+    <img src="./qezta.gif" alt="Animated Qezta torus logo" class="logo" />
     <span class="trademark-symbol" aria-hidden="true">™</span>
   </div>
 
-  <h1>Under Development</h1>
+  <h1>Qezta</h1>
+  <p>Software, infrastructure and developer tools.</p>
+  <a href="mailto:hello@qezta.com">hello@qezta.com</a>
 
-  <p>
-    This version of the site is currently under active development. Thanks for
-    stopping by!
-  </p>
-
-  <p class="link-paragraph">
-    Until then, visit Divit's portfolio:
-    <a href={mainSiteUrl} target="_blank" rel="noopener noreferrer"
-      >{mainSiteUrl}</a
-    >
-  </p>
-
-  <section class="contacts" aria-labelledby="contact-heading">
-    <h2 id="contact-heading">Contact Qezta</h2>
-    <p class="contact-note">
-      For enquiries today, email <a href="mailto:divit@qezta.com"
-        >divit@qezta.com</a
-      >. The company inboxes below are opening soon.
-    </p>
-    <dl class="contact-list">
-      {#each contacts as contact (contact.email)}
-        <div class="contact-card">
-          <dt>{contact.purpose}</dt>
-          <dd><a href={`mailto:${contact.email}`}>{contact.email}</a></dd>
-        </div>
+  <section aria-labelledby="projects">
+    <h2 id="projects">Projects on GitHub</h2>
+    <nav aria-labelledby="projects">
+      {#each projects as project (project)}
+        <a href={`https://github.com/Qezta/${project}`}>{project}</a>
       {/each}
-    </dl>
-    <p class="alias-note">
-      General-contact alias: <a href="mailto:hi@qezta.com">hi@qezta.com</a>.
-    </p>
+    </nav>
   </section>
 
   <SiteFooter />
@@ -70,7 +41,7 @@
     background-size: 256px 256px;
   }
 
-  .placeholder-container {
+  .homepage {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -128,76 +99,20 @@
     color: #bbb;
   }
 
-  .link-paragraph a {
-    overflow-wrap: anywhere;
-  }
-
-  .contacts {
-    width: 100%;
-    max-width: 40rem;
-    margin-top: 1rem;
-  }
-
   h2 {
     font-size: 1.1rem;
   }
 
-  .contact-note,
-  .alias-note {
-    font-size: 0.95rem;
-    line-height: 1.6;
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 1.5rem;
+    font-family: monospace;
   }
 
-  .contact-list {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.75rem;
-    text-align: left;
-  }
-
-  .contact-card {
-    min-width: 0;
-    padding: 1rem;
-    border: 1px solid #555;
-    border-radius: 0;
-    background: #131313eb;
-  }
-
-  dt {
-    color: #bbb;
-    font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-    font-size: 0.8rem;
-  }
-
-  dd {
-    margin: 0.4rem 0 0;
-    overflow-wrap: anywhere;
-    user-select: text;
-  }
-
-  .contact-card a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    max-width: 100%;
-    font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-    font-size: 0.9rem;
-  }
-
-  @media (max-width: 768px) {
-    .contact-card {
-      background: rgb(13 13 13 / 88%);
-    }
-  }
-
-  @media (max-width: 480px) {
-    .placeholder-container {
-      padding-inline: 1rem;
-    }
-
-    .contact-list {
-      grid-template-columns: 1fr;
-    }
+  nav a {
+    line-height: 44px;
   }
 
   a:focus-visible {
@@ -215,7 +130,7 @@
     }
   }
   // This site's controls follow the portfolio without changing the shared component.
-  .placeholder-container ~ :global(.source-link) {
+  .homepage ~ :global(.source-link) {
     box-sizing: border-box;
     min-height: 44px;
     padding: 0 14px;
@@ -232,19 +147,19 @@
       background-color 0.15s ease;
   }
 
-  .placeholder-container ~ :global(.source-link),
-  .placeholder-container ~ :global(.source-link *) {
+  .homepage ~ :global(.source-link),
+  .homepage ~ :global(.source-link *) {
     font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   }
 
-  .placeholder-container ~ :global(.source-link:hover) {
+  .homepage ~ :global(.source-link:hover) {
     border-color: #f5f5f5;
     background: #222;
     transform: none;
     box-shadow: none;
   }
 
-  .placeholder-container ~ :global(.source-link:focus-visible) {
+  .homepage ~ :global(.source-link:focus-visible) {
     outline: 2px solid #ff477f;
     outline-offset: 3px;
   }
