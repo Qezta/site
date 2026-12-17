@@ -3,6 +3,12 @@
   import SiteFooter from "$lib/components/SiteFooter.svelte";
 
   const projects = ["company-framework", "infra", "ui"];
+  const contacts = [
+    { purpose: "General enquiries", email: "hello@qezta.com" },
+    { purpose: "Security reports", email: "security@qezta.com" },
+    { purpose: "Privacy requests", email: "privacy@qezta.com" },
+    { purpose: "Legal notices", email: "legal@qezta.com" },
+  ];
 </script>
 
 <div class="homepage">
@@ -13,7 +19,21 @@
 
   <h1>Qezta</h1>
   <p>Software, infrastructure and developer tools.</p>
-  <a href="mailto:hello@qezta.com">hello@qezta.com</a>
+
+  <section class="contacts" aria-labelledby="contact-heading">
+    <h2 id="contact-heading">Contact</h2>
+    <dl class="contact-list">
+      {#each contacts as contact (contact.email)}
+        <div class="contact-card">
+          <dt>{contact.purpose}</dt>
+          <dd><a href={`mailto:${contact.email}`}>{contact.email}</a></dd>
+        </div>
+      {/each}
+    </dl>
+    <p class="alias-note">
+      General-contact alias: <a href="mailto:hi@qezta.com">hi@qezta.com</a>
+    </p>
+  </section>
 
   <section aria-labelledby="projects">
     <h2 id="projects">Projects on GitHub</h2>
@@ -101,6 +121,59 @@
 
   h2 {
     font-size: 1.1rem;
+  }
+
+  .contacts {
+    width: 100%;
+    max-width: 40rem;
+  }
+
+  .contact-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin: 0;
+    text-align: left;
+  }
+
+  .contact-card {
+    min-width: 0;
+    padding: 1rem;
+    border: 1px solid #555;
+    border-radius: 0;
+    background: #131313eb;
+  }
+
+  dt {
+    color: #bbb;
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    font-size: 0.8rem;
+  }
+
+  dd {
+    margin: 0.4rem 0 0;
+    overflow-wrap: anywhere;
+    user-select: text;
+  }
+
+  .contact-card a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    max-width: 100%;
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    font-size: 0.9rem;
+  }
+
+  .alias-note {
+    margin-bottom: 0;
+    font-size: 0.95rem;
+  }
+
+  @media (max-width: 480px) {
+    .contact-list {
+      grid-template-columns: 1fr;
+    }
   }
 
   nav {
