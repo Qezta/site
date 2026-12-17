@@ -6,7 +6,7 @@ const config = {
   preprocess: vitePreprocess(),
 
   kit: {
-    adapter: adapter({ precompress: true })
+    adapter: adapter({ precompress: true, fallback: '404.html' })
   }
 };
 
