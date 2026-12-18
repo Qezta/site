@@ -10,3 +10,4 @@
 - [ui](https://github.com/Qezta/ui)
 - [Sitemap](https://qezta.com/sitemap.xml): XML sitemap for crawlable site URLs.
 - [Robots](https://qezta.com/robots.txt): Crawler access policy.
+- [Age public key](https://qezta.com/age.txt): Post-quantum (ML-KEM-768 + X25519) age recipient for sending Qezta encrypted files: `curl -s https://qezta.com/age.txt | age -R - file > file.age`.

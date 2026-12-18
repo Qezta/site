@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { asset } from "$app/paths";
   import HuggingFaceIcon from "@qezta/ui/components/atoms/icons/HuggingFaceIcon.svelte";
 
   interface SocialLink {
@@ -127,6 +128,11 @@
         <!-- eslint-disable-next-line svelte/no-navigation-without-resolve -->
         <a href={link.href}>{link.name}</a>
       {/each}
+      <a
+        href={asset("/age.txt")}
+        title="Post-quantum age public key (ML-KEM-768 + X25519). Encrypt with: age -R age.txt"
+        >Age key</a
+      >
     </div>
   </nav>
   <p class="network-note">Also available on IPFS and Tor.</p>
