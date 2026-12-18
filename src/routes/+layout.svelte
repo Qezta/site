@@ -56,10 +56,15 @@
 </script>
 
 <svelte:head>
-  <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Qezta" />
   <meta property="og:title" content="Qezta" />
   <meta property="og:description" content="Software, infrastructure and developer tools." />
+  <meta property="og:image" content="https://www.qezta.com/og.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="The Qezta torus logo" />
   <meta name="twitter:card" content="summary" />
   <meta name="theme-color" content="#000" />
   <title>Qezta</title>

@@ -9,11 +9,63 @@
     { purpose: "Privacy requests", email: "privacy@qezta.com" },
     { purpose: "Legal notices", email: "legal@qezta.com" },
   ];
+
+  const origin = "https://www.qezta.com";
+  const description = "Software, infrastructure and developer tools.";
+  const jsonLd = JSON.stringify({
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": `${origin}/#organization`,
+        name: "Qezta",
+        legalName: "Qezta (OPC) Pvt. Ltd.",
+        url: `${origin}/`,
+        logo: `${origin}/qezta.png`,
+        description,
+        email: "hello@qezta.com",
+        founder: {
+          "@type": "Person",
+          "@id": "https://divit.qezta.com/#person",
+          name: "Divit Mittal",
+          url: "https://divit.qezta.com/",
+        },
+        sameAs: [
+          "https://github.com/Qezta",
+          "https://www.linkedin.com/company/qezta",
+          "https://huggingface.co/Qezta",
+        ],
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${origin}/#website`,
+        name: "Qezta",
+        url: `${origin}/`,
+        publisher: { "@id": `${origin}/#organization` },
+      },
+    ],
+  });
+  // Escape "<" so the JSON can't close the script element early.
+  const jsonLdTag = `<script type="application/ld+json">${jsonLd.replace(/</g, "\\u003c")}</${"script"}>`;
 </script>
+
+<svelte:head>
+  <link rel="canonical" href="{origin}/" />
+  <meta property="og:url" content="{origin}/" />
+  <!-- eslint-disable-next-line svelte/no-at-html-tags -- static JSON-LD built above -->
+  {@html jsonLdTag}
+</svelte:head>
 
 <div class="homepage">
   <div class="logo-mark">
-    <img src="./qezta.gif" alt="Animated Qezta torus logo" class="logo" />
+    <img
+      src="./qezta.gif"
+      alt="Animated Qezta torus logo"
+      class="logo"
+      width="270"
+      height="270"
+      fetchpriority="high"
+    />
     <span class="trademark-symbol" aria-hidden="true">™</span>
   </div>
 
