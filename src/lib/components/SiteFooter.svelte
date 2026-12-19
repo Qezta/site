@@ -5,7 +5,7 @@
   interface SocialLink {
     name: string;
     href: string;
-    icon: "github" | "linkedin" | "huggingface" | "x";
+    icon: "github" | "linkedin" | "huggingface" | "x" | "mastodon" | "bluesky";
   }
 
   interface AccessLink {
@@ -30,6 +30,16 @@
       href: "https://x.com/QeztaHQ",
       icon: "x",
     },
+    {
+      name: "Mastodon",
+      href: "https://mastodon.social/@Qezta",
+      icon: "mastodon",
+    },
+    {
+      name: "Bluesky",
+      href: "https://bsky.app/profile/qezta.bsky.social",
+      icon: "bluesky",
+    },
   ];
 
   const plannedProfiles = [
@@ -40,10 +50,6 @@
     {
       name: "Patreon",
       path: "M1.5 1.5h4v21h-4Zm13.75 0a7.75 7.75 0 1 0 0 15.5 7.75 7.75 0 0 0 0-15.5Z",
-    },
-    {
-      name: "Mastodon",
-      path: "M12 1.5c-4.3 0-8.6.3-9.4 4.3-.4 2.1-.4 5.2.1 7.4.6 3.3 3.4 4.1 6.1 4.4 1.1.1 2.2.1 3.2 0v2.5c-3 .7-5.3.2-7-1.1.3 2.2 2.6 3.5 5.5 3.5 4.4 0 9.8-1.1 10.6-7.9.4-2.7.4-6.5-.1-8.8-.8-4-5-4.3-9.1-4.3ZM6.3 6.3h2.3l.7 1.2 1.2-1.2h3l1.2 1.2.7-1.2h2.3v8.1h-2.4V9.5c0-1-.4-1.3-1-1.3s-1 .4-1 1.3v2.6h-2.4V9.5c0-.9-.4-1.3-1-1.3s-1 .3-1 1.3v4.9H6.3Z",
     },
     {
       name: "Kaggle",
@@ -96,7 +102,7 @@
               </svg>
             {:else if link.icon === "huggingface"}
               <HuggingFaceIcon size="20px" />
-            {:else}
+            {:else if link.icon === "x"}
               <svg
                 viewBox="0 0 24 24"
                 width="20"
@@ -105,6 +111,28 @@
               >
                 <path
                   d="M18.9 1.5h3.3l-7.2 8.2 8.5 12.8h-6.7l-5.3-8.1-7.1 8.1H1.1l8.8-10L1.7 1.5h6.9l4.8 7.4Zm-1.2 19h1.8L7.6 3.4H5.7Z"
+                />
+              </svg>
+            {:else if link.icon === "mastodon"}
+              <svg
+                viewBox="0 0 24 24"
+                width="20"
+                height="20"
+                fill="currentColor"
+              >
+                <path
+                  d="M12 1.5c-4.3 0-8.6.3-9.4 4.3-.4 2.1-.4 5.2.1 7.4.6 3.3 3.4 4.1 6.1 4.4 1.1.1 2.2.1 3.2 0v2.5c-3 .7-5.3.2-7-1.1.3 2.2 2.6 3.5 5.5 3.5 4.4 0 9.8-1.1 10.6-7.9.4-2.7.4-6.5-.1-8.8-.8-4-5-4.3-9.1-4.3ZM6.3 6.3h2.3l.7 1.2 1.2-1.2h3l1.2 1.2.7-1.2h2.3v8.1h-2.4V9.5c0-1-.4-1.3-1-1.3s-1 .4-1 1.3v2.6h-2.4V9.5c0-.9-.4-1.3-1-1.3s-1 .3-1 1.3v4.9H6.3Z"
+                />
+              </svg>
+            {:else}
+              <svg
+                viewBox="0 0 24 24"
+                width="20"
+                height="20"
+                fill="currentColor"
+              >
+                <path
+                  d="M5.2 3.1C7.8 5 10.1 7.8 12 10.2c1.9-2.4 4.2-5.2 6.8-7.1 2-.1 4.7 1.1 2.6 4.1-.5 1.1-1.4 2.1-2.4 3 2.3.4 4.8-.2 5-.3 0 2.2-.3 6.9-1.1 8.5-1.1 2.3-3.2 2.9-5.4 2.6-2.5-.4-3.9-1.8-4.2-2-.3.2-1.7 1.6-4.2 2-2.2.3-4.3-.3-5.4-2.6-.8-1.6-1.1-6.3-1.1-8.5.2.1 2.7.7 5 .3-1-.9-1.9-1.9-2.4-3-2.1-3 .6-4.2 2.6-4.1h.4Z"
                 />
               </svg>
             {/if}
