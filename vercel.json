@@ -1,5 +1,52 @@
 {
   "outputDirectory": "build",
   "framework": "sveltekit",
-  "ignoreCommand": "git diff HEAD^ HEAD --quiet -- . ':(exclude)*.md' ':(exclude).github' ':(exclude)flake' ':(exclude)flake.nix' ':(exclude)flake.lock'"
+  "ignoreCommand": "git diff HEAD^ HEAD --quiet -- . ':(exclude)*.md' ':(exclude).github' ':(exclude)flake' ':(exclude)flake.nix' ':(exclude)flake.lock'",
+  "redirects": [
+    {
+      "source": "/github",
+      "destination": "https://github.com/Qezta",
+      "permanent": false
+    },
+    {
+      "source": "/linkedin",
+      "destination": "https://www.linkedin.com/company/qezta",
+      "permanent": false
+    },
+    {
+      "source": "/huggingface",
+      "destination": "https://huggingface.co/Qezta",
+      "permanent": false
+    },
+    {
+      "source": "/hf",
+      "destination": "https://huggingface.co/Qezta",
+      "permanent": false
+    },
+    {
+      "source": "/x",
+      "destination": "https://x.com/QeztaHQ",
+      "permanent": false
+    },
+    {
+      "source": "/twitter",
+      "destination": "https://x.com/QeztaHQ",
+      "permanent": false
+    },
+    {
+      "source": "/mastodon",
+      "destination": "https://mastodon.social/@Qezta",
+      "permanent": false
+    },
+    {
+      "source": "/bluesky",
+      "destination": "https://bsky.app/profile/qezta.bsky.social",
+      "permanent": false
+    },
+    {
+      "source": "/bsky",
+      "destination": "https://bsky.app/profile/qezta.bsky.social",
+      "permanent": false
+    }
+  ]
 }
