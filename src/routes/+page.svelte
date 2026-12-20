@@ -153,7 +153,7 @@
 
   h1,
   h2 {
-    font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    font-family: var(--main-font);
     font-weight: 500;
     letter-spacing: 0.02em;
     color: #eee;
@@ -198,7 +198,7 @@
 
   dt {
     color: #bbb;
-    font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    font-family: var(--main-font);
     font-size: 0.8rem;
   }
 
@@ -213,7 +213,7 @@
     align-items: center;
     min-height: 44px;
     max-width: 100%;
-    font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    font-family: var(--main-font);
     font-size: 0.9rem;
   }
 
@@ -233,7 +233,7 @@
     flex-wrap: wrap;
     justify-content: center;
     column-gap: 1.5rem;
-    font-family: monospace;
+    font-family: var(--main-font);
   }
 
   nav a {
@@ -274,7 +274,7 @@
 
   .homepage ~ :global(.source-link),
   .homepage ~ :global(.source-link *) {
-    font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    font-family: var(--main-font);
   }
 
   .homepage ~ :global(.source-link:hover) {

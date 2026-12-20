@@ -230,7 +230,7 @@
   }
 
   .soon-label {
-    font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    font-family: var(--main-font);
     font-size: 9px;
     line-height: 1;
   }
@@ -239,7 +239,7 @@
   .network-note,
   .trademark-note,
   a {
-    font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    font-family: var(--main-font);
     font-size: 12px;
   }
 
