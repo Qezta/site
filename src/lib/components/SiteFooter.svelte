@@ -69,11 +69,12 @@
     <div class="links">
       {#each socialLinks as link (link.href)}
         <!-- Verified organization profiles are external URLs. -->
+        <!-- `me` lets Mastodon verify qezta.com on the Qezta profile. -->
         <!-- eslint-disable svelte/no-navigation-without-resolve -->
         <a
           href={link.href}
           target="_blank"
-          rel="noopener noreferrer"
+          rel="me noopener noreferrer"
           title={link.name}
           aria-label={`Qezta on ${link.name}`}
         >
