@@ -53,7 +53,7 @@
 
   h1 {
     margin: 0;
-    font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    font-family: var(--main-font);
     font-size: clamp(4rem, 18vw, 8rem);
     font-weight: 500;
     letter-spacing: 0.05em;
@@ -68,7 +68,7 @@
   }
 
   .home {
-    font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    font-family: var(--main-font);
     line-height: 44px;
     text-decoration: underline;
 

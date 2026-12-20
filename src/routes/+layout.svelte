@@ -4,7 +4,7 @@
   import { onMount } from 'svelte';
   import { browser } from '$app/environment';
   import '@qezta/ui/styles/global.scss';
-  import '@qezta/ui/styles/fonts.scss';
+  import '$lib/styles/fonts.css';
   import Cursor from '@qezta/ui/components/atoms/Cursor.svelte';
   import TouchCursor from '@qezta/ui/components/atoms/TouchCursor.svelte';
   import { burst } from '@qezta/ui/cursor';
